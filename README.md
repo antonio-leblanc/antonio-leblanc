@@ -1,14 +1,10 @@
-### I built an AI platform that protects 40 million hectares from wildfires.
+I'm a Senior AI Engineer at **[TRM Labs](https://www.trmlabs.com/)**, working on AI for blockchain intelligence.
 
-Now Senior AI Engineer at **[TRM Labs](https://www.trmlabs.com/)**, working on AI for blockchain intelligence.
+Before that, I spent seven years at **[1.5°C](https://umgrauemeio.com/)**, a climate tech company in Rio, six of them as co-founder and CTO. We built **Pantera**, a wildfire platform running on 190 field cameras across 40 million hectares: computer vision detection, satellite imagery, fire-risk models, and fire-spread simulation in one operation.
 
-Before that, co-founder & CTO at **[1.5°C](https://umgrauemeio.com/)** (Rio de Janeiro). I joined as an intern; ten months later I had to become CTO. I built and led **Pantera**, our AI wildfire platform covering prevention, early detection, fire-spread modeling, and operational response — and the team of engineers, ML specialists, and environmental scientists behind it.
+I also put AI agents to work across the company, plugged into the tools each team already used every day: Zendesk, Pipedrive, GitHub, AWS. A third of the company used them.
 
-- **Scale** — 190 field cameras, 40M+ hectares protected, including the Pantanal. Tuned for recall: a missed fire costs more than a false alarm.
-- **ForeFire** — Contributor since 2022, maintainer since 2025 of CNRS's open-source wildfire simulator (C++). Co-author on the [JOSS paper](https://doi.org/10.21105/joss.08680). Releases, CI/CD, Dockerization, docs.
-- **Production Agents** — 9 self-hosted [Hermes](https://github.com/NousResearch/hermes-agent) agents across dev, ops, and support. 450+ PRs merged by tech leads across 10 repos (>83% human merge rate, strict 2-PR WIP limits).
-
-Building at the intersection of AI, physical operations, and open source — where the hard part isn't the model, but putting it inside an operation where being wrong is expensive.
+Outside the day job, I maintain **[ForeFire](https://github.com/forefireAPI/forefire)**, CNRS's open-source wildfire simulator.
 
 [antonioleblanc.com](https://antonioleblanc.com) · [LinkedIn](https://www.linkedin.com/in/antonio-leblanc/)
 
